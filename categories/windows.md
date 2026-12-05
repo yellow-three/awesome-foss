@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-30 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+31 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [NanaZip](https://github.com/M2Team/NanaZip) | WinRAR / 7-Zip | OSI<br><sub>MIT</sub> | Windows | 7-Zip'in modern Windows 11 fork'u. |
 | [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | Sublime Text / UltraEdit | OSI<br><sub>GPL-3.0</sub> | Windows | Hafif kod ve metin editörü. |
 | [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) | Start11 / StartIsBack | OSI<br><sub>MIT</sub> | Windows | Klasik başlat menüsü. |
+| [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Farklı markaların oyuncu farelerinde DPI, polling rate ve sensör ayarlarını tarayıcıdan değiştiren panel. |
 | [Playnite](https://github.com/JosefNemec/Playnite) | Steam / GOG Galaxy kütüphanesi | OSI<br><sub>MIT</sub> | Windows | Tüm oyun mağazalarını tek kütüphanede toplama. |
 | [PowerToys](https://github.com/microsoft/PowerToys) | Windows'un eksikleri | OSI<br><sub>MIT</sub> | Windows | FancyZones, Command Palette, renk seçici, toplu yeniden adlandırma. |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | macOS Quick Look | OSI<br><sub>GPL-3.0</sub> | Windows | Boşluk tuşuyla dosya önizleme. |

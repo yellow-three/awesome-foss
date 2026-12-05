@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-64 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+68 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | [Calibre](https://github.com/kovidgoyal/calibre) | Kindle uygulaması | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | E-kitap kütüphanesi ve format dönüştürme. |
 | [Collabora Online](https://www.collaboraonline.com) | Google Docs (sunucu) | OSI<br><sub>MPL-2.0</sub> | Web | LibreOffice tabanlı, Nextcloud ile birlikte kullanılıyor. |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | OSI<br><sub>AGPL-3.0</sub> | Sunucu, Web | Sunucunun içeriği göremediği şifreli ofis paketi. |
+| [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış sunum uygulaması (ArtCraft, geliştirme aşamasında). |
 | [Docmost](https://github.com/docmost/docmost) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Ekip wikisi. |
 | [Documenso](https://github.com/documenso/documenso) | DocuSign | 🧩 Open-core<br><sub>AGPL-3.0 + EE</sub> | Sunucu | E-imza platformu. |
 | [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | OSI<br><sub>AGPL-3.0</sub> | Sunucu | PDF belgeleri doldurma ve e-imza. |
@@ -26,6 +27,7 @@
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | OSI<br><sub>GPL-3.0</sub> | Linux | Sade ve şık e-kitap okuyucu. |
 | [Formbricks](https://github.com/formbricks/formbricks) | Typeform / Google Forms | 🧩 Open-core<br><sub>AGPL-3.0</sub> | Web | Anket ve form. |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | Feedly | OSI<br><sub>AGPL-3.0</sub> | Web | RSS okuyucu. |
+| [GridCraft](https://github.com/storytold/gridcraft) | Microsoft Excel | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış tablo ve veri analizi uygulaması (ArtCraft, geliştirme aşamasında). |
 | [Grist](https://github.com/gristlabs/grist-core) | Airtable / Excel | OSI<br><sub>Apache-2.0</sub> | Sunucu, Web | Formülleri Python olan ilişkisel tablo uygulaması. |
 | [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | HackMD | OSI<br><sub>AGPL-3.0</sub> | Sunucu | Ortak, gerçek zamanlı Markdown düzenleme. |
 | [Huly](https://github.com/hcengineering/platform) | Linear + Slack + Notion | OSI<br><sub>EPL-2.0</sub> | Web | Hepsi bir arada ekip platformu. |
@@ -49,6 +51,7 @@
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Sunucu | Kod yazmadan form oluşturma. |
 | [Outline](https://github.com/outline/outline) | Notion (ekip wikisi) | ⚠️ Kısıtlı<br><sub>BSL-1.1</sub> | Web | Hızlı ve şık, ama lisansı kısıtlı. |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Belge arşivleme | OSI<br><sub>GPL-3.0</sub> | Web | Taranmış belgeleri OCR'lıyor ve aranabilir arşive çeviriyor. |
+| [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile yazılmış PDF okuma, düzenleme, birleştirme ve bölme aracı (ArtCraft, erken alfa). |
 | [Plane](https://github.com/makeplane/plane) | Jira / Linear | OSI<br><sub>AGPL-3.0</sub> | Web | Issue, sprint ve roadmap takibi. |
 | [Planka](https://github.com/plankanban/planka) | Trello | ⚠️ Kısıtlı<br><sub>PLANKA Community License</sub> | Web | Trello'ya en çok benzeyen arayüz. v2'de lisansı değişti. |
 | [Rallly](https://github.com/lukevella/rallly) | Doodle | OSI<br><sub>AGPL-3.0</sub> | Web | Ortak uygun zamanı oylama. |
@@ -67,6 +70,7 @@
 | [Vikunja](https://github.com/go-vikunja/vikunja) | Todoist | OSI<br><sub>AGPL-3.0</sub> | Web, Mobil | Liste, kanban, gantt görünümleri. |
 | [WeKan](https://github.com/wekan/wekan) | Trello | OSI<br><sub>MIT</sub> | Web | Kanban panosu. |
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Git ile senkron, markdown tabanlı. |
+| [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Rust ile sıfırdan yazılmış kelime işlemci (ArtCraft, geliştirme aşamasında). |
 | [Xournal++](https://github.com/xournalpp/xournalpp) | PDF Expert / GoodNotes | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | PDF üzerine el yazısı ve not. |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | Ulysses / Scrivener | OSI<br><sub>GPL-3.0</sub> | Masaüstü | Akademik yazım için Markdown editörü, Zotero ve Pandoc entegre. |
 | [Zotero](https://github.com/zotero/zotero) | Mendeley / EndNote | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS | Kaynakça ve makale yönetimi. |

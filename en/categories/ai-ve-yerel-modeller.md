@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-30 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+31 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | [Browser Use](https://github.com/browser-use/browser-use) | OpenAI Operator | OSI<br><sub>MIT</sub> | CLI | Browser control for AI agents. |
 | [Chatbox](https://github.com/chatboxai/chatbox) | ChatGPT desktop | OSI<br><sub>GPL-3.0</sub> | All | AI chat client that supports many providers. |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ChatGPT desktop | OSI<br><sub>AGPL-3.0</sub> | Desktop | Client that brings many model providers into one interface. |
+| [Craft Anything](https://github.com/storytold/craft-anything) | Lovable / Bolt | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Studies how a website, app or game works and has a coding agent build your own version (ArtCraft, early alpha). |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | Firecrawl (cloud) | OSI<br><sub>Apache-2.0</sub> | CLI, Server | Web crawling and content extraction for LLMs. |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ChatGPT Deep Research | OSI · 🔥 Trending<br><sub>MIT</sub> | Server, Docker | Long-horizon agent harness for research, coding and content creation. |
 | [Dify](https://github.com/langgenius/dify) | Zapier AI / Voiceflow | ⚠️ Restricted<br><sub>Dify Open Source (Apache + extra terms)</sub> | Server | Visual AI agents and RAG pipelines. |

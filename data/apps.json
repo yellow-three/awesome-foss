@@ -10781,10 +10781,11 @@
     "platforms": [
       "Linux",
       "Windows",
-      "macOS"
+      "macOS",
+      "Web"
     ],
-    "description": "Rust ile sıfırdan yazılmış, katmanlı fotoğraf editörü.",
-    "description_en": "Layer-based photo editor written from scratch in Rust.",
+    "description": "Rust ile sıfırdan yazılmış, katmanlı fotoğraf editörü (ArtCraft, erken alfa).",
+    "description_en": "Layer-based photo editor written from scratch in Rust (ArtCraft, early alpha).",
     "laravel": false,
     "trending": true
   },
@@ -10930,5 +10931,327 @@
     "description_en": "AI penetration testing tool that finds and validates vulnerabilities in your app.",
     "laravel": false,
     "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "Adobe Acrobat",
+    "name": "PdfCraft",
+    "url": "https://github.com/storytold/pdfcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile yazılmış PDF okuma, düzenleme, birleştirme ve bölme aracı (ArtCraft, erken alfa).",
+    "description_en": "PDF reader and editor for organizing, merging and splitting, written in Rust (ArtCraft, early alpha).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "Microsoft Word",
+    "name": "WordCraft",
+    "url": "https://github.com/storytold/wordcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile sıfırdan yazılmış kelime işlemci (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Word processor written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "Microsoft Excel",
+    "name": "GridCraft",
+    "url": "https://github.com/storytold/gridcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile sıfırdan yazılmış tablo ve veri analizi uygulaması (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Spreadsheet and data analysis app written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Ofis ve Üretkenlik",
+    "category_slug": "ofis-ve-uretkenlik",
+    "replaces": "PowerPoint / Keynote",
+    "name": "DeckCraft",
+    "url": "https://github.com/storytold/deckcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile sıfırdan yazılmış sunum uygulaması (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Presentation app written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Premiere Pro / DaVinci Resolve",
+    "name": "FilmCraft",
+    "url": "https://github.com/storytold/filmcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "description": "Rust ile sıfırdan yazılmış doğrusal olmayan video editörü (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Nonlinear video editor written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "After Effects",
+    "name": "EffectCraft",
+    "url": "https://github.com/storytold/effectcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Hareketli grafik ve compositing aracı (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Motion graphics and compositing tool (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Adobe Animate",
+    "name": "AniCraft",
+    "url": "https://github.com/storytold/anicraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "2D vektör animasyon editörü (ArtCraft, erken alfa).",
+    "description_en": "2D vector animation editor (ArtCraft, early alpha).",
+    "laravel": false,
+    "trending": false
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Ableton Live / Logic Pro",
+    "name": "SoundCraft",
+    "url": "https://github.com/storytold/soundcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile yazılmış dijital ses iş istasyonu (DAW) (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Digital audio workstation (DAW) written in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": false
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Substance Painter",
+    "name": "TextureCraft",
+    "url": "https://github.com/storytold/texturecraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "3D modeller üzerine doku boyama aracı (ArtCraft, geliştirme aşamasında).",
+    "description_en": "3D texture painting tool (ArtCraft, in development).",
+    "laravel": false,
+    "trending": false
+  },
+  {
+    "category": "Video, Ses ve 3D",
+    "category_slug": "video-ses-ve-3d",
+    "replaces": "Substance Designer",
+    "name": "MaterialCraft",
+    "url": "https://github.com/storytold/materialcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Düğüm tabanlı prosedürel malzeme tasarımı (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Node-based procedural material designer (ArtCraft, in development).",
+    "laravel": false,
+    "trending": false
+  },
+  {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "Lightroom",
+    "name": "LightCraft",
+    "url": "https://github.com/storytold/lightcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Tahribatsız fotoğraf arşivi ve RAW geliştirme (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Non-destructive photo library and raw developer (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "Illustrator",
+    "name": "VectorCraft",
+    "url": "https://github.com/storytold/vectorcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile sıfırdan yazılmış vektör çizim aracı (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Vector illustration tool written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "Figma",
+    "name": "FigCraft",
+    "url": "https://github.com/storytold/figcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Arayüz tasarımı ve prototipleme (ArtCraft, erken alfa).",
+    "description_en": "Interface design and prototyping (ArtCraft, early alpha).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "InDesign",
+    "name": "DesignCraft",
+    "url": "https://github.com/storytold/designcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Sayfa düzeni ve masaüstü yayıncılık editörü (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Page layout and desktop publishing editor (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Tasarım ve Grafik",
+    "category_slug": "tasarim-ve-grafik",
+    "replaces": "AutoCAD",
+    "name": "CADCraft",
+    "url": "https://github.com/storytold/cadcraft",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Rust ile sıfırdan yazılmış teknik çizim ve CAD uygulaması (ArtCraft, geliştirme aşamasında).",
+    "description_en": "Drafting and CAD application written from scratch in Rust (ArtCraft, in development).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "AI ve Yerel Modeller",
+    "category_slug": "ai-ve-yerel-modeller",
+    "replaces": "Lovable / Bolt",
+    "name": "Craft Anything",
+    "url": "https://github.com/storytold/craft-anything",
+    "license_type": "osi",
+    "license": "MIT / Apache-2.0",
+    "platforms": [
+      "Linux",
+      "Windows",
+      "macOS",
+      "Web"
+    ],
+    "description": "Bir sitenin, uygulamanın veya oyunun nasıl çalıştığını inceleyip kodlama ajanıyla benzerini kuran araç (ArtCraft, erken alfa).",
+    "description_en": "Studies how a website, app or game works and has a coding agent build your own version (ArtCraft, early alpha).",
+    "laravel": false,
+    "trending": true
+  },
+  {
+    "category": "Windows",
+    "category_slug": "windows",
+    "replaces": "Logitech G Hub / Razer Synapse",
+    "name": "OpenMouse",
+    "url": "https://github.com/OpenMouse-Project/openmouse",
+    "license_type": "osi",
+    "license": "AGPL-3.0",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "description": "Farklı markaların oyuncu farelerinde DPI, polling rate ve sensör ayarlarını tarayıcıdan değiştiren panel.",
+    "description_en": "Panel for changing DPI, polling rate and sensor settings on gaming mice from many brands, right in the browser.",
+    "laravel": false,
+    "trending": false
   }
 ]

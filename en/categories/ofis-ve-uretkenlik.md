@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-64 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+68 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,7 @@
 | [Calibre](https://github.com/kovidgoyal/calibre) | Kindle app | OSI<br><sub>GPL-3.0</sub> | Linux, Windows, macOS | E-book library and format conversion. |
 | [Collabora Online](https://www.collaboraonline.com) | Google Docs (server) | OSI<br><sub>MPL-2.0</sub> | Web | Based on LibreOffice, often used together with Nextcloud. |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | Google Workspace | OSI<br><sub>AGPL-3.0</sub> | Server, Web | Encrypted office suite whose server cannot see your content. |
+| [DeckCraft](https://github.com/storytold/deckcraft) | PowerPoint / Keynote | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Presentation app written from scratch in Rust (ArtCraft, in development). |
 | [Docmost](https://github.com/docmost/docmost) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Team wiki. |
 | [Documenso](https://github.com/documenso/documenso) | DocuSign | 🧩 Open-core<br><sub>AGPL-3.0 + EE</sub> | Server | E-signature platform. |
 | [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | OSI<br><sub>AGPL-3.0</sub> | Server | Fill in PDF documents and sign electronically. |
@@ -26,6 +27,7 @@
 | [Foliate](https://github.com/johnfactotum/foliate) | Apple Books | OSI<br><sub>GPL-3.0</sub> | Linux | Clean and elegant e-book reader. |
 | [Formbricks](https://github.com/formbricks/formbricks) | Typeform / Google Forms | 🧩 Open-core<br><sub>AGPL-3.0</sub> | Web | Surveys and forms. |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | Feedly | OSI<br><sub>AGPL-3.0</sub> | Web | RSS reader. |
+| [GridCraft](https://github.com/storytold/gridcraft) | Microsoft Excel | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Spreadsheet and data analysis app written from scratch in Rust (ArtCraft, in development). |
 | [Grist](https://github.com/gristlabs/grist-core) | Airtable / Excel | OSI<br><sub>Apache-2.0</sub> | Server, Web | Relational spreadsheet app with Python formulas. |
 | [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | HackMD | OSI<br><sub>AGPL-3.0</sub> | Server | Collaborative real-time Markdown editing. |
 | [Huly](https://github.com/hcengineering/platform) | Linear + Slack + Notion | OSI<br><sub>EPL-2.0</sub> | Web | All-in-one team platform. |
@@ -49,6 +51,7 @@
 | [OpnForm](https://github.com/OpnForm/OpnForm) | Typeform | 🧩 Open-core · 🟥 Laravel<br><sub>AGPL-3.0 + Enterprise</sub> | Server | Build forms without code. |
 | [Outline](https://github.com/outline/outline) | Notion (team wiki) | ⚠️ Restricted<br><sub>BSL-1.1</sub> | Web | Fast and polished, but with a restrictive license. |
 | [Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Document archiving | OSI<br><sub>GPL-3.0</sub> | Web | OCRs scanned documents and turns them into a searchable archive. |
+| [PdfCraft](https://github.com/storytold/pdfcraft) | Adobe Acrobat | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | PDF reader and editor for organizing, merging and splitting, written in Rust (ArtCraft, early alpha). |
 | [Plane](https://github.com/makeplane/plane) | Jira / Linear | OSI<br><sub>AGPL-3.0</sub> | Web | Issue, sprint and roadmap tracking. |
 | [Planka](https://github.com/plankanban/planka) | Trello | ⚠️ Restricted<br><sub>PLANKA Community License</sub> | Web | The interface closest to Trello. The license changed in v2. |
 | [Rallly](https://github.com/lukevella/rallly) | Doodle | OSI<br><sub>AGPL-3.0</sub> | Web | Vote on a time that works for everyone. |
@@ -67,6 +70,7 @@
 | [Vikunja](https://github.com/go-vikunja/vikunja) | Todoist | OSI<br><sub>AGPL-3.0</sub> | Web, Mobile | List, kanban and gantt views. |
 | [WeKan](https://github.com/wekan/wekan) | Trello | OSI<br><sub>MIT</sub> | Web | Kanban board. |
 | [Wiki.js](https://github.com/requarks/wiki) | Confluence | OSI<br><sub>AGPL-3.0</sub> | Web | Markdown-based, syncs with Git. |
+| [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | OSI · 🔥 Trending<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Word processor written from scratch in Rust (ArtCraft, in development). |
 | [Xournal++](https://github.com/xournalpp/xournalpp) | PDF Expert / GoodNotes | OSI<br><sub>GPL-2.0</sub> | Linux, Windows, macOS | Handwriting and notes on top of PDFs. |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | Ulysses / Scrivener | OSI<br><sub>GPL-3.0</sub> | Desktop | Markdown editor for academic writing with Zotero and Pandoc integration. |
 | [Zotero](https://github.com/zotero/zotero) | Mendeley / EndNote | OSI<br><sub>AGPL-3.0</sub> | Linux, Windows, macOS | Reference and paper management. |

@@ -2,7 +2,7 @@
 
 [← Ana sayfa](../README.md)
 
-30 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
+31 araç. **Etiketler:** OSI = OSI onaylı açık kaynak · 🧩 Open-core = OSI çekirdek + ticari lisanslı kısımlar · 📄 Diğer açık = OSI dışı serbest lisans · ⚠️ Kısıtlı = source-available/fair-code · 🟥 Laravel = Laravel ile yazılmış · 🔥 Trend = 2025 sonrası açılmış, 5000+ yıldızlı
 
 | Alternatif | Yerine geçtiği | Lisans | Platform | Açıklama |
 | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | [Browser Use](https://github.com/browser-use/browser-use) | OpenAI Operator | OSI<br><sub>MIT</sub> | CLI | AI ajanlarına tarayıcı kontrolü. |
 | [Chatbox](https://github.com/chatboxai/chatbox) | ChatGPT masaüstü | OSI<br><sub>GPL-3.0</sub> | Tümü | Birçok sağlayıcıyı destekleyen AI sohbet istemcisi. |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | ChatGPT masaüstü | OSI<br><sub>AGPL-3.0</sub> | Masaüstü | Birçok model sağlayıcısını tek arayüzde toplayan istemci. |
+| [Craft Anything](https://github.com/storytold/craft-anything) | Lovable / Bolt | OSI · 🔥 Trend<br><sub>MIT / Apache-2.0</sub> | Linux, Windows, macOS, Web | Bir sitenin, uygulamanın veya oyunun nasıl çalıştığını inceleyip kodlama ajanıyla benzerini kuran araç (ArtCraft, erken alfa). |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | Firecrawl (bulut) | OSI<br><sub>Apache-2.0</sub> | CLI, Sunucu | LLM'ler için web tarama ve içerik çıkarma. |
 | [DeerFlow](https://github.com/bytedance/deer-flow) | ChatGPT Deep Research | OSI · 🔥 Trend<br><sub>MIT</sub> | Sunucu, Docker | Araştırma, kod yazma ve içerik üretimi için uzun soluklu ajan sistemi. |
 | [Dify](https://github.com/langgenius/dify) | Zapier AI / Voiceflow | ⚠️ Kısıtlı<br><sub>Dify Open Source (Apache + ek şart)</sub> | Sunucu | Görsel AI ajan ve RAG akışları. |
