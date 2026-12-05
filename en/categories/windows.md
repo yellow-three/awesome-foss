@@ -2,7 +2,7 @@
 
 [← Home](../README.md)
 
-30 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
+31 tools. **Labels:** OSI = OSI-approved open source · 🧩 Open-core = OSI core + commercially licensed parts · 📄 Other open = free license outside OSI · ⚠️ Restricted = source-available/fair-code · 🟥 Laravel = built with Laravel · 🔥 Trending = created 2025 or later, 5000+ stars
 
 | Alternative | Replaces | License | Platform | Description |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,7 @@
 | [NanaZip](https://github.com/M2Team/NanaZip) | WinRAR / 7-Zip | OSI<br><sub>MIT</sub> | Windows | Modern Windows 11 fork of 7-Zip. |
 | [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | Sublime Text / UltraEdit | OSI<br><sub>GPL-3.0</sub> | Windows | Lightweight code and text editor. |
 | [Open-Shell](https://github.com/Open-Shell/Open-Shell-Menu) | Start11 / StartIsBack | OSI<br><sub>MIT</sub> | Windows | Classic Start menu. |
+| [OpenMouse](https://github.com/OpenMouse-Project/openmouse) | Logitech G Hub / Razer Synapse | OSI<br><sub>AGPL-3.0</sub> | Web, Windows, macOS, Linux | Panel for changing DPI, polling rate and sensor settings on gaming mice from many brands, right in the browser. |
 | [Playnite](https://github.com/JosefNemec/Playnite) | Steam / GOG Galaxy library | OSI<br><sub>MIT</sub> | Windows | Gather every game store into one library. |
 | [PowerToys](https://github.com/microsoft/PowerToys) | What Windows lacks | OSI<br><sub>MIT</sub> | Windows | FancyZones, Command Palette, color picker and bulk rename. |
 | [QuickLook](https://github.com/QL-Win/QuickLook) | macOS Quick Look | OSI<br><sub>GPL-3.0</sub> | Windows | Preview files with the space bar. |
